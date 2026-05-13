@@ -1,0 +1,6 @@
+{
+  "name": "VerifyIntern",
+  "description": "Multi-modal internship validator using Gemini 1.5 Pro to detect fake job postings and recruitment fraud.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
